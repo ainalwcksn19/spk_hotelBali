@@ -1,0 +1,151 @@
+kode,nama_hotel,lokasi,harga_diskon,persentase_diskon,rating_tamu,jarak_km,skor_lokasi
+A1,The Anvaya Beach Resort Bali,"Kuta, Bali",4017600.0,20.0,8.9,,5
+A2,The Apurva Kempinski Bali,"Nusa Dua Beach, Bali",10890480.0,25.0,8.9,,5
+A3,"The Westin Resort Nusa Dua, Bali","The Westin Resort Nusa Dua, Bali",3000800.0,25.0,8.8,,5
+A4,The Sakala Resort Bali - All Suites,"Tanjung Benoa, Bali",1392000.0,42.0,8.5,,5
+A5,Discovery Kartika Plaza Bali,"Kuta, Bali",1300000.0,25.0,8.6,,5
+A6,Urban Styles Inata Bisma Ubud,"Monkey Forest, Bali",405000.0,50.0,8.5,,5
+A7,Hilton Bali Resort,"Nusa Dua Beach, Bali",2904000.0,25.0,8.7,,5
+A8,The ONE Legian,"Legian, Bali",1137600.0,21.0,8.5,,5
+A9,Prama Sanur Beach Bali,"Sanur, Bali",771120.0,66.0,8.5,,5
+A10,Ramada Encore by Wyndham Bali Seminyak,"Seminyak, Bali",903375.0,45.0,8.6,,5
+A11,ASTON Kuta Hotel & Residence,"Kuta, Bali",1690650.0,15.0,8.6,,5
+A12,Merusaka Nusa Dua,"Nusa Dua Beach, Bali",2079675.0,35.0,8.9,,5
+A13,Kanishka Villas,"Seminyak, Bali",1162954.0,19.0,8.2,,5
+A14,Kanvaz Village Resort Seminyak,"Seminyak, Bali",2408913.0,25.0,8.9,,5
+A15,RIMBA by AYANA Bali,"Jimbaran, Bali",2931225.0,25.0,9.0,,5
+A16,Grand Inna Kuta,"Kuta, Bali",1036800.0,46.0,8.5,,5
+A17,"Nusa Dua Beach Hotel & Spa, Bali","Nusa Dua Beach Hotel & Spa, Bali",2104222.0,45.0,8.7,,5
+A18,Mercure Bali Nusa Dua,"Nusa Dua, Bali",759033.0,25.0,8.2,,5
+A19,Padma Resort Ubud,"Payangan, Bali",4064710.0,30.0,9.1,,2
+A20,Conrad Bali,"Tanjung Benoa, Bali",3115751.0,25.0,8.7,,5
+A21,Grand Hyatt Bali,"Nusa Dua Beach, Bali",2493773.0,25.0,8.5,,5
+A22,Horison Seminyak,"Seminyak, Bali",1000000.0,50.0,8.4,,5
+A23,Aryaduta Bali,"Kuta, Bali",1035000.0,25.0,8.7,,5
+A24,Swiss Belhotel Tuban,"Kuta, Bali",743000.0,25.0,8.6,,5
+A25,Hotel Dafam Savvoya Seminyak,"Seminyak, Bali",754540.0,31.35,8.4,,5
+A26,The Lerina Hotel Nusa Dua,"Nusa Dua, Bali",472500.0,50.0,8.5,,5
+A27,Four Star by Trans Hotel,"South Denpasar, Bali",524400.0,31.0,8.4,,4
+A28,Bali Dynasty Resort,"Kuta, Bali",1321201.0,37.0,8.6,,5
+A29,Wyndham Garden Kuta Beach Bali,"Kuta, Bali",774000.0,25.0,8.1,,5
+A30,Hotel Santika Siligita Nusa Dua,"Nusa Dua, Bali",875000.0,25.0,8.5,,5
+A31,Sheraton Bali Kuta Resort,"Kuta, Bali",2601500.0,25.0,8.8,,5
+A32,Tribe Bali Kuta Beach,"Kuta, Bali",1228393.0,25.0,9.1,,5
+A33,Kaisa Villas Seminyak,"Seminyak, Bali",1715000.0,30.0,8.8,,5
+A34,Novotel Bali Nusa Dua - Hotel & Residences,"Nusa Dua Beach, Bali",1426590.0,25.0,8.5,,5
+A35,Danoya Villa Seminyak,"Seminyak, Bali",2380950.0,35.0,8.7,,5
+A36,Grand Palace Hotel Sanur - Bali,"Sanur, Bali",621000.0,40.0,8.7,,5
+A37,HARRIS Hotel and Conventions Denpasar Bali,"North Denpasar, Bali",397600.0,30.0,8.5,,4
+A38,THE 1O1 Bali Oasis Sanur,"Sanur, Bali",1119000.0,25.0,8.5,,5
+A39,HARRIS Hotel Kuta Tuban Bali,"Tuban, Bali",730000.0,25.0,8.4,,5
+A40,Mövenpick Resort and Spa Bali,"Jimbaran, Bali",2464300.0,25.0,8.8,,5
+A41,Kuta Paradiso Hotel,"Kuta, Bali",907200.0,59.5,8.4,,5
+A42,Diamond Hotel Kuta Bali,"Kuta, Bali",626400.0,20.0,8.2,,5
+A43,Hotel Santika Seminyak,"Seminyak, Bali",492500.0,50.0,8.7,,5
+A44,Hyatt Regency Bali,"Sanur, Bali",2401411.0,25.0,8.7,,5
+A45,Villa Kayu Raja,"Seminyak, Bali",1528468.0,63.0,8.6,,5
+A46,Pullman Bali Legian Beach,"Legian, Bali",1815000.0,25.0,8.3,,5
+A47,Bintang Bali Resort,"Kuta, Bali",1146960.0,46.0,8.6,,5
+A48,Amaris Hotel Pratama Nusa Dua,"Nusa Dua, Bali",375000.0,25.0,8.0,,5
+A49,The Ritz-Carlton Bali,"Nusa Dua Beach, Bali",4719000.0,25.0,8.8,,5
+A50,The Patra Bali Resort & Villas,"Kuta, Bali",1069200.0,40.0,8.8,,5
+A51,favehotel Sunset Seminyak,"Seminyak, Bali",612360.0,25.0,8.5,,5
+A52,Melia Bali,"Nusa Dua Beach, Bali",2346902.0,10.0,8.9,,5
+A53,THE 1O1 Bali Fontana Seminyak,"Legian, Bali",1300000.0,25.0,8.6,,5
+A54,Hotel Indigo BALI SEMINYAK BEACH,"Seminyak, Bali",3822516.0,25.0,9.0,,5
+A55,Mamaka by Ovolo,"Kuta, Bali",1312243.0,31.36,8.9,,5
+A56,The Trans Resort Bali,"Seminyak, Bali",2587500.0,25.0,9.0,,5
+A57,The Nest Hotel Nusa Dua,"Tanjung Benoa, Bali",777600.0,28.0,8.8,,5
+A58,Plataran Canggu Resort and Spa,"Canggu, Bali",3201660.0,44.0,8.8,,4
+A59,Grand Whiz Hotel Nusa Dua,"Nusa Dua Beach, Bali",675410.0,42.0,8.5,,5
+A60,Swiss-Belresort Watu Jimbar,"Sanur, Bali",843700.0,28.5,8.6,,5
+A61,Hilton Garden Inn Bali Ngurah Rai Airport,"Tuban, Bali",893000.0,20.0,8.5,,5
+A62,VOUK Hotel & Suites,"Nusa Dua Beach, Bali",1161800.0,26.0,8.2,,5
+A63,Lloyd's Inn Bali,"Seminyak, Bali",1345049.0,31.35,8.6,,5
+A64,Courtyard by Marriott Bali Seminyak Resort,"Seminyak, Bali",1996500.0,25.0,9.0,,5
+A65,Ramada by Wyndham Bali Sunset Road Kuta,"Kuta, Bali",639122.0,25.0,8.2,,5
+A66,Grand Istana Rama Hotel,"Kuta, Bali",741260.0,40.34,8.3,,5
+A67,Hotel Nikko Bali Benoa Beach,"Tanjung Benoa, Bali",1217160.0,32.68,8.6,,5
+A68,Boss Legian Hotel,"Legian, Bali",450001.0,8.41,8.2,,5
+A69,Courtyard by Marriott Bali Nusa Dua Resort,"Nusa Dua Beach, Bali",1936000.0,25.0,8.6,,5
+A70,Aksari Resort Ubud,"Tegallalang, Bali",4862000.0,35.0,8.9,,4
+A71,Tijili Benoa Hotel,"Tanjung Benoa, Bali",1228500.0,35.0,8.8,,5
+A72,The St. Regis Bali Resort - CHSE Certified,"Nusa Dua Beach, Bali",7623000.0,25.0,9.0,,5
+A73,Swiss Belhotel Rainforest,"Kuta, Bali",835000.0,25.0,8.3,,5
+A74,Bedrock Hotel Kuta Bali,"Kuta, Bali",703800.0,54.0,8.6,,5
+A75,Four Seasons Resort Bali at Jimbaran Bay - CHSE Certified,"Jimbaran, Bali",18283100.0,25.0,8.8,,5
+A76,HARRIS Hotel Seminyak,"Seminyak, Bali",904500.0,10.0,8.5,,5
+A77,Benoa Sea Suites and Villas,"Tanjung Benoa, Bali",1180800.0,59.0,8.6,,5
+A78,Grand Zuri Kuta Bali,"Kuta, Bali",750150.0,34.0,8.6,,5
+A79,Prime Plaza Hotel Sanur – Bali,"Sanur, Bali",837115.0,36.0,8.5,,5
+A80,Bali Paragon Resort Hotel,"Jimbaran, Bali",518888.0,60.5,8.5,,5
+A81,Samabe Bali Suites & Villas,"Nusa Dua Beach, Bali",6108027.0,15.0,9.0,,5
+A82,Fairfield by Marriott Bali Kuta Sunset Road,"Kuta, Bali",1185800.0,25.0,8.7,,5
+A83,"Four Points by Sheraton Bali, Kuta","Legian, Bali",1210000.0,25.0,8.5,,5
+A84,Alila Seminyak,"Seminyak, Bali",5536114.0,25.0,8.9,,5
+A85,Mercure Bali Legian,"Legian, Bali",882090.0,25.0,8.4,,5
+A86,Grand Kuta Hotel & Residence,"Legian, Bali",592200.0,53.0,8.4,,5
+A87,Pandawa Hill Resort,"Nusa Dua Beach, Bali",475640.0,45.0,8.7,,5
+A88,Artotel Sanur - Bali,"Sanur, Bali",946080.0,20.0,8.8,,5
+A89,Bulgari Resort Bali - CHSE Certified,"Pecatu, Bali",28011500.0,25.0,9.2,,4
+A90,Holiday Inn Resort Bali Benoa,"Tanjung Benoa, Bali",1929787.0,25.0,9.0,,5
+A91,Bhanuswari Resort & Spa,"Kemenuh, Bali",2294118.0,75.0,8.5,,2
+A92,Buana Bali Villas & Spa,"Jimbaran, Bali",3906000.0,30.0,8.9,,5
+A93,Le Meridien Bali Jimbaran - CHSE Certified,"Jimbaran, Bali",1754500.0,25.0,8.6,,5
+A94,Anantara Bali Uluwatu Resort,"Pecatu, Bali",8594038.0,20.0,8.8,,4
+A95,Hadi Poetra Hotel,"Kuta, Bali",351560.0,66.0,8.2,,5
+A96,SIX SENSES ULUWATU BALI,"Pecatu, Bali",17950513.0,25.0,8.4,,4
+A97,"Mandapa, A Ritz-Carlton Reserve","Kedewatan, Bali",15881251.0,25.0,8.7,,4
+A98,The Wakanda Resort A Pramana Experience,"Kemenuh, Bali",1532088.0,35.0,9.0,,2
+A99,BEST WESTERN Kuta Villa,"Kuta, Bali",432000.0,20.0,8.1,,5
+A100,ibis Styles Bali Benoa,"Tanjung Benoa, Bali",733770.0,25.0,8.3,,5
+A101,The Mulia - Nusa Dua,"Nusa Dua Beach, Bali",8833150.0,25.0,9.2,,5
+A102,Amaris Teuku Umar Denpasar,"West Denpasar, Bali",373269.0,19.0,8.2,,4
+A103,Stark Boutique Hotel and Spa Bali,"Kuta, Bali",597778.0,45.0,8.2,,5
+A104,b Hotel Bali & Spa,"West Denpasar, Bali",630000.0,60.55,8.5,,4
+A105,Lovina Beach Club & Resort,"Lovina, Bali",1140750.0,25.0,8.5,,3
+A106,"Marriott's Autograph Collection, The Stones Hotel, Bali","Marriott's Autograph Collection, The Stones Hotel, Bali",2190100.0,25.0,8.8,,5
+A107,Ohana Hotel Kuta,"Kuta, Bali",580500.0,57.0,8.6,,5
+A108,Seminyak Icon by Karaniya Experience,"Seminyak, Bali",2282375.0,69.0,8.7,,5
+A109,SOL by Melia Benoa Bali-All Inclusive,"Tanjung Benoa, Bali",1396023.0,12.73,8.4,,5
+A110,HOTEL & RESIDENCES Riverview Kuta - Bali (Associated HARRIS),"Kuta, Bali",832680.0,10.0,8.4,,5
+A111,Hotel Santika Kuta,"Kuta, Bali",614250.0,35.0,8.6,,5
+A112,Wyndham Tamansari Jivva Resort,"Klungkung, Bali",814500.0,20.0,8.7,,2
+A113,Nunamkhalu Private Villas & Spa,"Kutuh, Bali",5522727.0,19.0,9.2,,2
+A114,Kaamala Resort Ubud,"Ubud, Bali",4109795.0,19.0,9.1,,5
+A115,Abian Harmony Hotel & Spa,"Sanur, Bali",584001.0,55.35,8.4,,5
+A116,ibis Styles Bali Denpasar,"West Denpasar, Bali",427706.0,25.0,8.3,,4
+A117,"Four Points by Sheraton Bali, Ungasan","Jimbaran, Bali",968000.0,25.0,8.7,,5
+A118,Vinila Villas Nusa Dua by Nakula,"Nusa Dua, Bali",3898125.0,30.0,8.8,,5
+A119,Kamandalu Ubud,"Ubud, Bali",3202746.0,37.0,9.1,,5
+A120,The Light Exclusive Villa and Spa,"Seminyak, Bali",1341450.0,25.0,8.3,,5
+A121,Zizz Convention Hotel,"West Denpasar, Bali",600001.0,25.0,8.3,,4
+A122,The Akmani Legian,"Legian, Bali",800970.0,30.0,8.6,,5
+A123,The Vira Bali Boutique Hotel & Suite,"Kuta, Bali",1269675.0,55.0,8.7,,5
+A124,Famous Hotel Kuta,"Tuban, Bali",2476800.0,57.0,8.4,,5
+A125,Element by Westin Bali Ubud,"Ubud, Bali",1452000.0,25.0,9.0,,5
+A126,Four Seasons Resort Bali at Sayan - CHSE Certified,"Sayan, Bali",16577000.0,25.0,9.2,,4
+A127,POP! Hotel Denpasar - Bali,"North Denpasar, Bali",342000.0,10.0,8.0,,4
+A128,Fairfield by Marriott Bali Legian,"Legian, Bali",1427800.0,25.0,8.7,,5
+A129,"The Westin Resort & Spa Ubud, Bali","The Westin Resort & Spa Ubud, Bali",3267000.0,25.0,9.0,,5
+A130,Kuta Seaview Boutique Hotel & Spa,"Kuta, Bali",1831500.0,45.0,8.6,,5
+A131,Aloft Bali Seminyak- CHSE Certified,"Seminyak, Bali",1548800.0,25.0,8.8,,5
+A132,Hotel Zia Bali - Kuta,"Kuta, Bali",1056187.0,19.0,8.3,,5
+A133,Bali Elephant,"Jimbaran, Bali",270000.0,50.0,7.9,,5
+A134,Alam Kawi Ubud Resort & Spa,"Tampaksiring, Bali",135000.0,85.0,8.7,,2
+A135,Grand Mirage Resort & Thalasso Bali,"Tanjung Benoa, Bali",1722971.0,8.41,8.5,,5
+A136,CLIO APARTMENTS,"Seminyak, Bali",810000.0,10.0,8.7,,5
+A137,"Sthala, a Tribute Portfolio Hotel, Ubud Bali","Ubud, Bali",1573000.0,25.0,9.0,,5
+A138,SereS Springs Resort & Spa,"Ubud, Bali",1797939.0,35.0,9.0,,5
+A139,Sithala Villa Seminyak,"Seminyak, Bali",3240000.0,25.0,8.8,,5
+A140,The Ritz-Carlton Bali Villas,"Nusa Dua Beach, Bali",10950500.0,25.0,8.7,,5
+A141,ZURI Express Jimbaran,"Jimbaran, Bali",409500.0,20.0,8.6,,5
+A142,The Grand Bali Nusa Dua,"Nusa Dua Beach, Bali",1175625.0,25.0,8.6,,5
+A143,Padma Resort  Legian,"Legian, Bali",3305871.0,69.0,9.1,,5
+A144,Mars City Hotel,"South Denpasar, Bali",248724.0,58.0,7.8,,4
+A145,Klapa Resort,"Pecatu, Bali",1836000.0,15.0,8.5,,4
+A146,Amaroossa Suite Bali,"Nusa Dua, Bali",528960.0,36.0,7.9,,5
+A147,The Vasini Hotel,"East Denpasar, Bali",257400.0,56.0,8.3,,4
+A148,Puri Padma Hotel,"Ubud, Bali",945000.0,50.0,8.7,,5
+A149,Karma Kandara,"Ungasan, Bali",8279999.0,8.41,8.5,,4
+A150,Royal Regantris Kuta,"Kuta, Bali",377041.0,19.0,8.6,,5
